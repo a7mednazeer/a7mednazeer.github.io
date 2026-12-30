@@ -106,7 +106,7 @@ No installation or build tools are required.
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/a7mednazeer/<your-repo-name>.git
+git clone https://github.com/a7mednazeer/a7mednazeer.github.io.git
 cd <your-repo-name>
 ```
 
