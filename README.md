@@ -186,8 +186,8 @@ Copy an existing `.project-card` block inside `.projects-grid` and update its co
 
 ### Profile photo and CV
 
-- Replace `IMG_0315.png` with your own image (keep the filename or update the `<img src>` in the About section).
-- Update the CV link on the `.btn-cv` button in the navigation bar.
+- You can find my own image in the About section.
+- You can find my CV on the `.btn-cv` button in the navigation bar.
 
 ---
 
@@ -199,7 +199,7 @@ Copy an existing `.project-card` block inside `.projects-grid` and update its co
 2. Go to **Settings → Pages**.
 3. Under **Build and deployment**, set the source to **Deploy from a branch**.
 4. Select the `main` branch and the `/ (root)` folder, then save.
-5. After a minute or two, the site will be live at `https://github.com/a7mednazeer/a7mednazeer.github.io/`.
+5. After a minute or two, the site will be live at `https://github.com/a7mednazeer.github.io/`.
 
 > Name the repository `a7mednazeer.github.io` to publish it at the root domain `https://a7mednazeer.github.io/`.
 
