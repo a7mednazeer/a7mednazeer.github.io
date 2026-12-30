@@ -107,7 +107,7 @@ No installation or build tools are required.
 
 ```bash
 git clone https://github.com/a7mednazeer/a7mednazeer.github.io.git
-cd <your-repo-name>
+cd a7mednazeer.github.io
 ```
 
 **2. Open the site**
